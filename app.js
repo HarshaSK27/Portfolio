@@ -1,4 +1,5 @@
 document.addEventListener('DOMContentLoaded', () => {
+
     // Initialize Lucide Icons safely
     if (typeof lucide !== 'undefined') {
         lucide.createIcons();
