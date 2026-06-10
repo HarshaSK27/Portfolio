@@ -1,0 +1,591 @@
+<!DOCTYPE html>
+<html lang="en" class="theme-amber">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Harsha S Kulambi | AI/ML Engineer & Information Science Graduate</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Fira+Code:wght@400;500&display=swap" rel="stylesheet">
+    <!-- Lucide Icons CDN -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="portfolio-body">
+
+    <!-- Floating Background Canvas & Mouse Glow -->
+    <canvas id="particle-canvas" class="particle-canvas"></canvas>
+    <div class="cursor-glow" id="cursor-glow"></div>
+
+    <!-- Navigation Bar -->
+    <header class="navbar">
+        <div class="nav-logo">
+            <span class="logo-accent">HARSHA</span><span> S KULAMBI</span>
+        </div>
+        <nav class="nav-links">
+            <a href="#about" class="nav-link">About</a>
+            <a href="#skills" class="nav-link">Skills</a>
+            <a href="#experience" class="nav-link">Experience</a>
+            <a href="#projects" class="nav-link">Projects</a>
+            <a href="#certifications" class="nav-link">Credentials</a>
+            <a href="#achievements" class="nav-link">Leadership</a>
+        </nav>
+        <div class="nav-cta">
+            <a href="#contact" class="btn btn-outline btn-sm">Get in Touch</a>
+        </div>
+    </header>
+
+    <!-- MAIN SCROLLABLE CONTENT -->
+    <main class="main-content">
+
+        <!-- SECTION 1: HERO SECTION -->
+        <section class="section hero-section" id="hero">
+            <div class="section-container hero-grid">
+                <div class="hero-content reveal-slide-up">
+                    <span class="hero-tag">AI/ML ENGINEER & DEVELOPER</span>
+                    <h1 class="hero-title">
+                        Hi, I'm <br>
+                        <span class="gradient-text">Harsha S Kulambi</span>
+                    </h1>
+                    <div class="typewriter-container">
+                        <span class="typewriter-prefix">> _</span>
+                        <span id="typewriter-text" class="typewriter-body"></span>
+                    </div>
+                    <p class="hero-desc">
+                        Information Science Engineering graduate specializing in designing Explainable AI systems, scalable REST APIs, and automation engines. Practical expertise in Python, machine learning, and relational data layers.
+                    </p>
+                    <div class="hero-actions">
+                        <a href="resume.pdf" download class="btn btn-primary">
+                            <i data-lucide="download"></i> Download Resume (ATS)
+                        </a>
+                        <a href="#contact" class="btn btn-secondary">
+                            Establish Connection <i data-lucide="arrow-right"></i>
+                        </a>
+                    </div>
+                    <div class="social-strip">
+                        <a href="https://github.com/HarshaSK27" target="_blank" class="social-icon-btn" aria-label="GitHub">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-github"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"/><path d="M9 18c-4.51 2-5-2-7-2"/></svg>
+                        </a>
+                        <a href="https://www.linkedin.com/in/harsha-s-kulambi-867847267/" target="_blank" class="social-icon-btn" aria-label="LinkedIn">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-linkedin"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect width="4" height="12" x="2" y="9"/><circle cx="4" cy="4" r="2"/></svg>
+                        </a>
+                        <a href="mailto:harshasudheerk27@gmail.com" class="social-icon-btn" aria-label="Email">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-mail"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+                        </a>
+                    </div>
+                </div>
+                
+                <div class="hero-avatar-area reveal-fade">
+                    <div class="avatar-glow-ring"></div>
+                    <div class="avatar-card glass-card">
+                        <!-- References the copied professional headshot -->
+                        <img src="profile.png" alt="Harsha S Kulambi" class="avatar-image">
+                    </div>
+                </div>
+            </div>
+
+            <!-- Interactive Statistics counter widgets -->
+            <div class="section-container stats-grid reveal-slide-up">
+                <div class="stat-card glass-card" data-stat-target="8.78" data-stat-prefix="" data-stat-suffix=" CGPA">
+                    <div class="stat-number">0.00</div>
+                    <div class="stat-label">Academic Score (BIET ISE)</div>
+                </div>
+                <div class="stat-card glass-card" data-stat-target="3" data-stat-prefix="" data-stat-suffix="+ Projects">
+                    <div class="stat-number">0</div>
+                    <div class="stat-label">AI/ML & Full-Stack Projects</div>
+                </div>
+                <div class="stat-card glass-card" data-stat-target="1" data-stat-prefix="" data-stat-suffix=" Internship">
+                    <div class="stat-number">0</div>
+                    <div class="stat-label">Industry Internship Completed</div>
+                </div>
+                <div class="stat-card glass-card" data-stat-target="4" data-stat-prefix="" data-stat-suffix="+ Certs">
+                    <div class="stat-number">0</div>
+                    <div class="stat-label">Professional Credentials</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION 2: ABOUT ME -->
+        <section class="section about-section" id="about">
+            <div class="section-container">
+                <h2 class="section-heading reveal-slide-up"><span>01.</span> About Me</h2>
+                
+                <div class="about-grid">
+                    <div class="about-main glass-card reveal-slide-up">
+                        <h3>Career Objective & Profile</h3>
+                        <p>
+                            Detail-oriented Information Science Engineering graduate with a strong foundation in machine learning architectures, web services development, and software lifecycle principles. Committed to crafting high-fidelity automation scripts, integrating predictive data streams, and exploring Explainable AI (XAI) models to build developer systems that inspire corporate and community confidence.
+                        </p>
+                        <p>
+                            Equipped with thorough hands-on experience in backend API controllers, relational transaction design, and validation procedures. Quick learner ready to adapt to emerging enterprise pipelines and add value to engineering groups.
+                        </p>
+                    </div>
+
+                    <div class="about-education glass-card reveal-slide-up">
+                        <h3>Academic Timeline</h3>
+                        <div class="education-timeline">
+                            <div class="timeline-item">
+                                <div class="timeline-marker"></div>
+                                <div class="timeline-item-header">
+                                    <h4>B.E. in Information Science</h4>
+                                    <span class="timeline-item-date">2022 - 2026</span>
+                                </div>
+                                <p class="timeline-inst">Bapuji Institute of Engineering and Technology (BIET), Davangere</p>
+                                <p class="timeline-score">Cumulative Grade Point Average: <strong>8.78 CGPA</strong></p>
+                            </div>
+                            <div class="timeline-item">
+                                <div class="timeline-marker"></div>
+                                <div class="timeline-item-header">
+                                    <h4>Class XII (PUC - PCMB)</h4>
+                                    <span class="timeline-item-date">2020 - 2022</span>
+                                </div>
+                                <p class="timeline-inst">Vidhvath Academy of Science, Davangere</p>
+                                <p class="timeline-score">Aggregate PUC Percentage: <strong>89.83%</strong></p>
+                            </div>
+                            <div class="timeline-item">
+                                <div class="timeline-marker"></div>
+                                <div class="timeline-item-header">
+                                    <h4>SSLC (Class X)</h4>
+                                    <span class="timeline-item-date">2020</span>
+                                </div>
+                                <p class="timeline-inst">SPSMR High School, Davanagere</p>
+                                <p class="timeline-score">SSLC Score: <strong>82.22%</strong></p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION 3: SKILLS -->
+        <section class="section skills-section" id="skills">
+            <div class="section-container">
+                <h2 class="section-heading reveal-slide-up"><span>02.</span> Technical Arsenal</h2>
+                
+                <div class="skills-grid">
+                    <!-- Progress Bars Grid (Left Column) -->
+                    <div class="skills-levels glass-card reveal-slide-up">
+                        <h3>Domain Competency</h3>
+                        
+                        <div class="skill-category">
+                            <h4>Programming Languages</h4>
+                            <div class="skill-bar-wrapper" data-skill-percent="88">
+                                <div class="skill-bar-label"><span>Python & JavaScript</span><span>88%</span></div>
+                                <div class="skill-bar-track"><div class="skill-bar-fill"></div></div>
+                            </div>
+                            <div class="skill-bar-wrapper" data-skill-percent="80">
+                                <div class="skill-bar-label"><span>SQL & Relational DBs</span><span>80%</span></div>
+                                <div class="skill-bar-track"><div class="skill-bar-fill"></div></div>
+                            </div>
+                        </div>
+
+                        <div class="skill-category">
+                            <h4>AI & Machine Learning</h4>
+                            <div class="skill-bar-wrapper" data-skill-percent="85">
+                                <div class="skill-bar-label"><span>Explainable AI (SHAP / LIME)</span><span>85%</span></div>
+                                <div class="skill-bar-track"><div class="skill-bar-fill"></div></div>
+                            </div>
+                            <div class="skill-bar-wrapper" data-skill-percent="78">
+                                <div class="skill-bar-label"><span>NLP & Model Training</span><span>78%</span></div>
+                                <div class="skill-bar-track"><div class="skill-bar-fill"></div></div>
+                            </div>
+                        </div>
+
+                        <div class="skill-category">
+                            <h4>Systems & Virtualization</h4>
+                            <div class="skill-bar-wrapper" data-skill-percent="75">
+                                <div class="skill-bar-label"><span>Cloud Computing & VMs</span><span>75%</span></div>
+                                <div class="skill-bar-track"><div class="skill-bar-fill"></div></div>
+                            </div>
+                            <div class="skill-bar-wrapper" data-skill-percent="82">
+                                <div class="skill-bar-label"><span>Postman API Testing & QA</span><span>82%</span></div>
+                                <div class="skill-bar-track"><div class="skill-bar-fill"></div></div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Interactive Badges visualization panel (Right Column) -->
+                    <div class="skills-explorer glass-card reveal-slide-up">
+                        <h3>Interactive Tech Explorer</h3>
+                        <p class="explorer-hint">Hover or click any skill badge below to view specific library frameworks and project integration details.</p>
+                        
+                        <div class="skills-tag-cloud">
+                            <span class="skill-tag" data-skill="python">Python</span>
+                            <span class="skill-tag" data-skill="javascript">JavaScript</span>
+                            <span class="skill-tag" data-skill="sql">SQL</span>
+                            <span class="skill-tag" data-skill="ml">Machine Learning</span>
+                            <span class="skill-tag" data-skill="xai">Explainable AI</span>
+                            <span class="skill-tag" data-skill="nlp">NLP</span>
+                            <span class="skill-tag" data-skill="node">Node.js / Express</span>
+                            <span class="skill-tag" data-skill="mongodb">MongoDB & MySQL</span>
+                            <span class="skill-tag" data-skill="cloud">Cloud & Virtualization</span>
+                            <span class="skill-tag" data-skill="git">GitHub & DevOps</span>
+                            <span class="skill-tag" data-skill="testing">QA Testing & Postman</span>
+                        </div>
+
+                        <div class="explorer-detail-box" id="explorer-detail-box">
+                            <h4 id="exp-title"><i data-lucide="info"></i> Awaiting Selection</h4>
+                            <p id="exp-text">Interact with any skill bubble above to inspect its project execution details, dependencies, and engineering practices.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION 4: EXPERIENCE & INTERNSHIP -->
+        <section class="section experience-section" id="experience">
+            <div class="section-container">
+                <h2 class="section-heading reveal-slide-up"><span>03.</span> Experience & Internships</h2>
+                
+                <div class="experience-timeline-container reveal-slide-up">
+                    <div class="exp-timeline-track"></div>
+                    
+                    <div class="exp-timeline-card glass-card">
+                        <div class="exp-timeline-marker"></div>
+                        <div class="exp-card-header">
+                            <div class="exp-role-title">
+                                <h3>Full Stack Developer Intern</h3>
+                                <span class="exp-company">ROBOWAVES, Bengaluru</span>
+                            </div>
+                            <span class="exp-date">Jan 2026 – May 2026</span>
+                        </div>
+                        
+                        <div class="exp-body">
+                            <p class="exp-summary">
+                                Contributed to building responsive web interfaces, optimizing server API routing, and preparing testing logs in a modern development lifecycle environment.
+                            </p>
+                            <ul class="exp-bullets">
+                                <li>
+                                    <strong>React.js Interfaces:</strong> Designed modular React elements to construct interface control blocks, implementing spotlight event handlers.
+                                </li>
+                                <li>
+                                    <strong>Express.js APIs:</strong> Developed REST controller endpoints utilizing Node.js and Express backend routing.
+                                </li>
+                                <li>
+                                    <strong>Database Operations:</strong> Formulated collection models in MongoDB and handled schema structures in MySQL database setups.
+                                </li>
+                                <li>
+                                    <strong>API Validation:</strong> Engineered collection routes and validated response parameters using Postman verification suites.
+                                </li>
+                                <li>
+                                    <strong>QA Assurance:</strong> Conducted system verification steps and prepared bug lifecycle parameters across the SDLC.
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION 5: PROJECTS -->
+        <section class="section projects-section" id="projects">
+            <div class="section-container">
+                <h2 class="section-heading reveal-slide-up"><span>04.</span> Selected Projects</h2>
+                
+                <div class="projects-grid">
+                    <!-- Project 1: Explainable AI -->
+                    <div class="project-card glass-card reveal-slide-up">
+                        <div class="project-card-header">
+                            <span class="project-tag">AI/ML & XAI</span>
+                            <div class="project-links">
+                                <a href="https://github.com/HarshaSK27" target="_blank" aria-label="GitHub Repository">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-github"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"/><path d="M9 18c-4.51 2-5-2-7-2"/></svg>
+                                </a>
+                                <a href="#" aria-label="Live Demo">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-external-link"><path d="M15 3h6v6"/><path d="M10 14 21 3"/><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></svg>
+                                </a>
+                            </div>
+                        </div>
+                        <h3>SoilIQ: Crop Suitability & Nutrient Analysis</h3>
+                        <p class="project-desc">
+                            A machine learning engine that forecasts crop recommendations based on soil NPK ratios. Integrates SHAP (Shapley Additive exPlanations) and LIME models to display feature impact heatmaps, rendering opaque ML arrays transparent for agricultural decision support.
+                        </p>
+                        <div class="project-tech-pills">
+                            <span>Python</span><span>Scikit-Learn</span><span>SHAP</span><span>LIME</span><span>Flask</span>
+                        </div>
+                    </div>
+
+                    <!-- Project 2: Voice Food Ordering -->
+                    <div class="project-card glass-card reveal-slide-up">
+                        <div class="project-card-header">
+                            <span class="project-tag">Full-Stack Web</span>
+                            <div class="project-links">
+                                <a href="https://github.com/HarshaSK27" target="_blank" aria-label="GitHub Repository">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-github"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"/><path d="M9 18c-4.51 2-5-2-7-2"/></svg>
+                                </a>
+                                <a href="#" aria-label="Live Demo">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-external-link"><path d="M15 3h6v6"/><path d="M10 14 21 3"/><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></svg>
+                                </a>
+                            </div>
+                        </div>
+                        <h3>EchoEats: Voice food Ordering System</h3>
+                        <p class="project-desc">
+                            Designed a full-stack platform integrated with a browser speech-recognition model to allow hands-free order configurations. Built a robust React dashboard state manager, structured transactional tables in SQL, and exposed REST controllers via Django APIs.
+                        </p>
+                        <div class="project-tech-pills">
+                            <span>React</span><span>Django</span><span>Python</span><span>Speech API</span><span>MySQL</span>
+                        </div>
+                    </div>
+
+                    <!-- Project 3: Robowaves Test Hub -->
+                    <div class="project-card glass-card reveal-slide-up">
+                        <div class="project-card-header">
+                            <span class="project-tag">Systems & QA</span>
+                            <div class="project-links">
+                                <a href="https://github.com/HarshaSK27" target="_blank" aria-label="GitHub Repository">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-github"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"/><path d="M9 18c-4.51 2-5-2-7-2"/></svg>
+                                </a>
+                                <a href="#" aria-label="Live Demo">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-external-link"><path d="M15 3h6v6"/><path d="M10 14 21 3"/><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></svg>
+                                </a>
+                            </div>
+                        </div>
+                        <h3>Robowaves API Portal & Test Hub</h3>
+                        <p class="project-desc">
+                            Engineered client dashboard panels and backend route controls. Coordinated Express query structures, designed document-based collection aggregates in MongoDB, and automated route testing procedures using Postman suites.
+                        </p>
+                        <div class="project-tech-pills">
+                            <span>Node.js</span><span>Express</span><span>MongoDB</span><span>Postman</span><span>Git</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION 6: CERTIFICATIONS -->
+        <section class="section certifications-section" id="certifications">
+            <div class="section-container">
+                <h2 class="section-heading reveal-slide-up"><span>05.</span> Professional Credentials</h2>
+                
+                <div class="certifications-grid">
+                    <div class="cert-card glass-card reveal-slide-up">
+                        <div class="cert-icon-box"><i data-lucide="award"></i></div>
+                        <h4>AI Fundamentals</h4>
+                        <p class="cert-issuer">Infosys Springboard</p>
+                        <p class="cert-details">Core Artificial Intelligence foundations, search strategies, ML frameworks, and deep architectures.</p>
+                    </div>
+                    <div class="cert-card glass-card reveal-slide-up">
+                        <div class="cert-icon-box"><i data-lucide="database"></i></div>
+                        <h4>DBMS Part 1</h4>
+                        <p class="cert-issuer">Infosys Springboard</p>
+                        <p class="cert-details">Relational algebra, normalization schemas, nested indexing, query optimization structures, and transactions.</p>
+                    </div>
+                    <div class="cert-card glass-card reveal-slide-up">
+                        <div class="cert-icon-box"><i data-lucide="bar-chart-3"></i></div>
+                        <h4>Power BI for Students</h4>
+                        <p class="cert-issuer">Simplilearn</p>
+                        <p class="cert-details">Interactive report design, DAX formulas, data cleaning transforms, and business intelligence panels.</p>
+                    </div>
+                    <div class="cert-card glass-card reveal-slide-up">
+                        <div class="cert-icon-box"><i data-lucide="folder-open"></i></div>
+                        <h4>Introduction to MongoDB</h4>
+                        <p class="cert-issuer">MongoDB University</p>
+                        <p class="cert-details">NoSQL document schemas, CRUD commands, aggregation pipelines, performance indexes, and database clustering.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION 7: ACHIEVEMENTS & LEADERSHIP -->
+        <section class="section achievements-section" id="achievements">
+            <div class="section-container">
+                <h2 class="section-heading reveal-slide-up"><span>06.</span> Leadership & Activities</h2>
+                
+                <div class="achievements-grid">
+                    <div class="achievement-card glass-card reveal-slide-up">
+                        <div class="ach-header">
+                            <i data-lucide="users"></i>
+                            <h3>Hackathon Organizing Volunteer</h3>
+                        </div>
+                        <p>
+                            Coordinated technical logistics and infrastructure for participants at state-level development competitions. Assisted competing developers in configuring server environments, setting up Express controllers, and debugging backend database sockets.
+                        </p>
+                    </div>
+
+                    <div class="achievement-card glass-card reveal-slide-up">
+                        <div class="ach-header">
+                            <i data-lucide="calendar"></i>
+                            <h3>College Technical Fest Coordinator</h3>
+                        </div>
+                        <p>
+                            Served as lead event manager for college technical coding sprints. Structured puzzle formats, coordinated rules and grading criteria with event judges, and successfully managed schedules for over 150 competing engineering students.
+                        </p>
+                    </div>
+
+                    <div class="achievement-card glass-card reveal-slide-up">
+                        <div class="ach-header">
+                            <i data-lucide="presentation"></i>
+                            <h3>Seminars & Technical Presentation</h3>
+                        </div>
+                        <p>
+                            Prepared and presented academic seminars covering Machine Learning structures, Explainable AI concepts (SHAP & LIME), and LLM Prompt engineering protocols for student engineering circles at BIET Davangere.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION 8: CONTACT SECTION -->
+        <section class="section contact-section" id="contact">
+            <div class="section-container">
+                <h2 class="section-heading reveal-slide-up"><span>07.</span> Secure Connection Gateway</h2>
+                
+                <div class="contact-grid">
+                    <!-- Simple Contact Form -->
+                    <div class="contact-form-panel glass-card reveal-slide-up">
+                        <h3>Establish Connection</h3>
+                        <p class="form-desc">Provide your parameters below to establish a secure transmission and request a confirmation receipt dispatch.</p>
+                        
+                        <form id="contact-form" class="bento-form" action="https://formsubmit.co/harshasudheerk27@gmail.com" method="POST" target="hidden-iframe">
+                            <!-- FormSubmit Configuration Settings -->
+                            <input type="hidden" name="_subject" value="Acknowledgement Receipt - Harsha S Kulambi Portfolio">
+                            <input type="hidden" name="_autoresponse" value="Thank you for establishing a secure connection. I have successfully received your query/feedback and will get back to you with a formal response within 12 hours. Best Regards, Harsha S Kulambi (AI/ML Engineer & Information Science Graduate).">
+                            
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="sender-name">Name</label>
+                                    <input type="text" id="sender-name" name="name" placeholder="John Doe" required>
+                                </div>
+                                <div class="form-group">
+                                    <label for="sender-email">Your Mail</label>
+                                    <input type="email" id="sender-email" name="email" placeholder="john@company.com" required>
+                                </div>
+                            </div>
+                            <div class="form-group">
+                                <label for="sender-message">Reply</label>
+                                <textarea id="sender-message" name="message" rows="4" placeholder="Write your message details here..." required></textarea>
+                            </div>
+                            <button type="submit" class="btn btn-primary btn-full">
+                                <span>Dispatch Query & Request Receipt</span>
+                                <i data-lucide="send"></i>
+                            </button>
+                        </form>
+                    </div>
+
+                    <!-- Simulate connection console logger -->
+                    <div class="contact-console-panel glass-card reveal-slide-up">
+                        <div class="console-header">
+                            <span class="console-title"><span class="console-dot-indicator"></span> query_service.log</span>
+                            <span class="console-badge">IDLE</span>
+                        </div>
+                        <div class="console-body" id="console-logs">
+                            <div class="log-line text-muted">// Awaiting secure query parameters...</div>
+                            <div class="log-line text-muted">// Gateway listening on SSL/TLS port 443...</div>
+                            <div class="log-line blink-cursor">> _</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Inbox Receipt overlay modal -->
+                <div class="inbox-card-wrapper hidden" id="inbox-preview-container">
+                    <div class="inbox-card glass-card glowing-blue-border">
+                        <div class="inbox-header">
+                            <div class="inbox-header-top">
+                                <span class="mail-badge">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-check-circle"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+                                    Receipt Dispatched
+                                </span>
+                                <span class="mail-time">Just Now</span>
+                            </div>
+                            <h4 class="mail-subject" id="inbox-mail-subject">Acknowledgement Receipt</h4>
+                            <div class="mail-sender-details">
+                                <span class="avatar-mock">HK</span>
+                                <div>
+                                    <div class="sender-name">
+                                        Harsha S Kulambi 
+                                        <span class="verified-badge">
+                                            <svg xmlns="http://www.w3.org/2000/svg" width="8" height="8" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-check"><polyline points="20 6 9 17 4 12"/></svg>
+                                            System Dispatcher
+                                        </span>
+                                    </div>
+                                    <div class="sender-email">noreply@harshaskulambi.tech</div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="inbox-body">
+                            <p>Dear <strong id="inbox-visitor-name">[Visitor]</strong>,</p>
+                            <p>This is an automated confirmation verifying that your secure query has been successfully transmitted and logged on my portfolio gateway database.</p>
+                            <p><strong>A copy of this receipt has been dispatched to your mailbox (<span id="inbox-visitor-email">[Email]</span>).</strong></p>
+                            <p>
+                                I am currently reviewing your feedback. As an Information Science Engineering graduate and AI/ML Engineer (Class of 2026), I am highly proactive about connecting with recruiters and developers to discuss hiring or technical collaborations.
+                            </p>
+                            <p>Summary of details received:</p>
+                            <div class="mail-details-fields">
+                                <div class="form-group">
+                                    <label for="inbox-visitor-email-display">Your Mail</label>
+                                    <input type="email" id="inbox-visitor-email-display" class="receipt-input" readonly value="[Email]">
+                                </div>
+                                <div class="form-group">
+                                    <label for="inbox-visitor-msg">Reply</label>
+                                    <textarea id="inbox-visitor-msg" class="receipt-textarea" readonly rows="3">[Message]</textarea>
+                                </div>
+                            </div>
+                            <p>I will review your message details and get back to you with a formal response within 12 hours.</p>
+                            <p class="sign-off">Best Regards,<br><strong>Harsha S Kulambi</strong><br><span class="text-muted text-sm">Information Science Engineer & Full Stack Developer | BIET 2026</span></p>
+                            
+
+                        </div>
+                        <div class="inbox-footer">
+                            <span class="status-sent">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-check-check"><polyline points="7 13 12 18 22 8"/><path d="M12 18 17 13"/><path d="m3 16 5-5-1.5-1.5"/></svg>
+                                Confirmation receipt dispatched successfully
+                            </span>
+                            <button type="button" class="btn btn-text btn-close-inbox" id="btn-close-preview">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-eye-off"><path d="M9.88 9.88a3 3 0 1 0 4.24 4.24"/><path d="M10.73 5.08A10.43 10.43 0 0 1 12 5c7 0 10 7 10 7a13.16 13.16 0 0 1-1.67 2.68"/><path d="M6.61 6.61A13.52 13.52 0 0 0 2 12s3 7 10 7a9.74 9.74 0 0 0 5.39-1.61"/><line x1="2" y1="2" x2="22" y2="22"/></svg>
+                                Close Preview
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <span class="logo-accent">HARSHA</span><span> S KULAMBI</span>
+                    <p>Information Science Engineer | AI/ML Engineer | Full Stack Developer | BIET Class of 2026.</p>
+                </div>
+                <div class="footer-links-group">
+                    <h4>Sections</h4>
+                    <div class="footer-links">
+                        <a href="#about">About Me</a>
+                        <a href="#skills">Technical Arsenal</a>
+                        <a href="#experience">Internships</a>
+                        <a href="#projects">Selected Work</a>
+                    </div>
+                </div>
+                <div class="footer-links-group">
+                    <h4>Connect</h4>
+                    <div class="footer-links">
+                        <a href="https://github.com/HarshaSK27" target="_blank">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-github"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"/><path d="M9 18c-4.51 2-5-2-7-2"/></svg>
+                            github.com/HarshaSK27
+                        </a>
+                        <a href="https://www.linkedin.com/in/harsha-s-kulambi-867847267/" target="_blank">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-linkedin"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect width="4" height="12" x="2" y="9"/><circle cx="4" cy="4" r="2"/></svg>
+                            linkedin.com/in/harsha-s-kulambi-867847267/
+                        </a>
+                        <a href="mailto:harshasudheerk27@gmail.com">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-mail"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+                            harshasudheerk27@gmail.com
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Harsha S Kulambi. Professional AI/ML Portfolio. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="app.js"></script>
+    <!-- Hidden iframe to capture FormSubmit POST submission without reloading the main page -->
+    <iframe name="hidden-iframe" id="hidden-iframe" class="hidden"></iframe>
+</body>
+</html>
